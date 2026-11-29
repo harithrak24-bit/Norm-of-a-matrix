@@ -6,6 +6,57 @@ To write a program to find the 1-norm, 2-norm and infinity norm of the matrix an
 2.	Anaconda – Python 3.7 Installation / Moodle-Code Runner
 ## Algorithm:
 
+. Norm of a Matrix
+Step 1. Import the NumPy and OS libraries.
+
+Step 2. Set the OpenBLAS threads to 1.
+
+Step 3. Get the matrix input from the user using input().
+
+Step 4. Convert the input matrix into a NumPy array using np.array().
+
+Step 5. Calculate the 1-Norm of the matrix using np.linalg.norm(mat, 1).
+
+Step 6. Format the calculated result to two decimal places using "{:.2f}".format(ans).
+
+Step 7. Display the final result using print().
+
+2. Norm of a Matrix
+   
+Step 1. Import the OS library.
+
+Step 2. Set the OpenBLAS threads to 1.
+
+Step 3. Import the NumPy library.
+
+Step 4. Get the matrix input from the user using input().
+
+Step 5. Convert the input into a NumPy array using np.array().
+
+Step 6. Calculate the L2-Norm using np.linalg.norm(mat, 2).
+
+Step 7. Format the result to two decimal places using "{:.2f}".format(ans).
+
+Step 8. Display the result using print().
+
+3. Infinity Norm of a Matrix
+
+Step 1. Import the OS library.
+
+Step 2. Set the OpenBLAS threads to 1.
+
+Step 3. Import the NumPy library.
+
+Step 4. Get the matrix input from the user using input().
+
+Step 5. Convert the input into a NumPy array using np.array().
+
+Step 6. Calculate the Infinity Norm using np.linalg.norm(mat, np.inf).
+
+Step 7. Format the result to two decimal places using "{:.2f}".format(ans).
+
+Step 8. Display the result using print().
+
 ## Program:
 ```Python
 # Register No:
